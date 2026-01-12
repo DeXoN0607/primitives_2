@@ -7,12 +7,12 @@ public class Main {
         int bonusAmount = 0;
 
         if (replenishment > 1000) {
-            bonusAmount = replenishment/100;
-            replenishment = replenishment+bonusAmount;
+            bonusAmount = replenishment / 100;
+            replenishment = replenishment + bonusAmount;
         }
-        int newBalance = balance+replenishment;
+        int newBalance = balance + replenishment;
 
-        System.out.println("Ваш баланс:" + newBalance );
-        System.out.println("Бонусных рублей начислено:" + bonusAmount );
+        System.out.println("Ваш баланс:" + newBalance);
+        System.out.println("Бонусных рублей начислено:" + bonusAmount);
     }
 }
